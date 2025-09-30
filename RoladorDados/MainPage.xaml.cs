@@ -1,4 +1,6 @@
-﻿namespace RoladorDados
+﻿using Microsoft.UI.Xaml.Input;
+
+namespace RoladorDados
 {
     public partial class MainPage : ContentPage
     {
@@ -23,6 +25,12 @@
 
         private void RolarDadoBtn_Clicked(object sender, EventArgs e)
         {
+            int n = Convert.ToInt32(QteLadosPck.SelectedItem);
+            int valor;
+            Random rnd = new();
+            valor = rnd.Next(1, n + 1);
+            NumSorteadoLbl.Text = Convert.ToString(valor);
+
 
         }
     }
