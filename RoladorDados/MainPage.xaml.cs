@@ -26,14 +26,13 @@ namespace RoladorDados
 
         private void RolarDadoBtn_Clicked(object sender, EventArgs e)
         {
-            // int n = Convert.ToInt32(QteLadosPck.SelectedItem);
+            int n = Convert.ToInt32(QteLadosPck.SelectedItem);
             // int valor;
             // Random rnd = new();
             // valor = rnd.Next(1, n + 1);
-            Dado dado = new Dado(2);
+            Dado dado = new Dado(n);
+            dado.Rolar();
             NumSorteadoLbl.Text = Convert.ToString(dado.LadoSorteado);
-
-
         }
     }
 
